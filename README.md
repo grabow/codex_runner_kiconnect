@@ -82,7 +82,7 @@ Das Skript fragt dann nach:
 1. KI:Connect API-Key
 2. Modellname
 
-Wenn beim Modellnamen schon `Grabowski_Tester_Completion` vorgeschlagen wird, kannst du diesen mit Enter uebernehmen oder durch den Modellnamen aus deiner Lehrveranstaltung ersetzen.
+Wenn beim Modellnamen schon `gpt-5.3-codex_hag` vorgeschlagen wird, kannst du diesen mit Enter uebernehmen oder durch den Modellnamen aus deiner Lehrveranstaltung ersetzen.
 
 ## Was das Skript macht
 
@@ -146,7 +146,7 @@ uv run python setup_codex_ki_con1.py --model MODELLNAME
 Beispiel:
 
 ```bash
-uv run python setup_codex_ki_con1.py --model Grabowski_Tester_Completion
+uv run python setup_codex_ki_con1.py --model gpt-5.3-codex_hag
 ```
 
 ## API-Key nicht weitergeben

@@ -25,7 +25,7 @@ from pathlib import Path
 
 BASE_URL = "https://chat.kiconnect.nrw/api/v1"
 DEFAULT_PROFILE = "ki_con1"
-DEFAULT_MODEL = "Grabowski_Tester_Completion"
+DEFAULT_MODEL = "gpt-5.3-codex_hag"
 
 
 def toml_quote(value: str) -> str:
