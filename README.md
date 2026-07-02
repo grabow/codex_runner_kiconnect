@@ -5,7 +5,7 @@ Dieses Repository richtet Codex CLI fuer den KI:Connect-Endpunkt ein.
 Das Skript fragt nach:
 
 - deinem KI:Connect API-Key
-- dem Modellnamen, den du verwenden sollst
+- dem Modellnamen; als funktionierender Standard ist `EA1_Labor_GPT-5.5` voreingestellt
 
 Danach schreibt es die passende Codex-Konfiguration und startet Codex mit dem Profil `ki_con1`.
 
@@ -18,7 +18,12 @@ Du brauchst:
 - `uv`
 - Codex CLI
 - einen KI:Connect API-Key
-- den Modellnamen, den du von der Lehrveranstaltung bekommen hast
+
+Das getestete Standardmodell ist:
+
+```text
+EA1_Labor_GPT-5.5
+```
 
 ## Codex CLI installieren
 
@@ -82,7 +87,7 @@ Das Skript fragt dann nach:
 1. KI:Connect API-Key
 2. Modellname
 
-Wenn beim Modellnamen schon `gpt-5.3-codex_hag` vorgeschlagen wird, kannst du diesen mit Enter uebernehmen oder durch den Modellnamen aus deiner Lehrveranstaltung ersetzen.
+Beim Modellnamen wird `EA1_Labor_GPT-5.5` vorgeschlagen. Mit Enter uebernimmst du diesen getesteten Standard. Falls du einen anderen Modellnamen erhalten hast, kannst du ihn stattdessen eingeben.
 
 ## Was das Skript macht
 
@@ -146,7 +151,7 @@ uv run python setup_codex_ki_con1.py --model MODELLNAME
 Beispiel:
 
 ```bash
-uv run python setup_codex_ki_con1.py --model gpt-5.3-codex_hag
+uv run python setup_codex_ki_con1.py --model EA1_Labor_GPT-5.5
 ```
 
 ## API-Key nicht weitergeben
